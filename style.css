@@ -439,6 +439,9 @@ body::before {
 .btn-pedir--ifood:hover { background: #c4121f; }
 .btn-pedir--whatsapp { background: #25D366; color: #fff; }
 .btn-pedir--whatsapp:hover { background: #1fba58; }
+.btn-pedir--site { background: var(--verde-escuro); color: #fff; }
+.btn-pedir--site:hover { background: var(--terracota); }
+.cardapio-cta { display: flex; justify-content: center; margin: 0 0 2rem; }
 
 .entrega-form-wrap {
   background: #fff; border: 1px solid rgba(45,74,46,0.1);
