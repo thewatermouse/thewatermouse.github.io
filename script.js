@@ -147,3 +147,23 @@ document.addEventListener('click', function(e){
     page: location.pathname
   });
 });
+
+/* ====== GTM: eventos extras (Pedir agora, telefone, e-mail, formularios) ====== */
+document.addEventListener('click', function(e){
+  const a = e.target.closest && e.target.closest('a[href]');
+  if(!a) return;
+  const h = a.getAttribute('href') || '';
+  let ev = null;
+  if(h.indexOf('pedir.thewatermouse.com') > -1 || h.indexOf('pedir.melindaejulius.com.br') > -1) ev = 'pedir_agora_click';
+  else if(h.indexOf('tel:') === 0) ev = 'phone_click';
+  else if(h.indexOf('mailto:') === 0) ev = 'email_click';
+  if(!ev) return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: ev, link_url: a.href, page: location.pathname });
+});
+document.addEventListener('submit', function(e){
+  const f = e.target;
+  if(!f || f.tagName !== 'FORM') return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'generate_lead', form_id: f.id || 'contato', page: location.pathname });
+}, true);
