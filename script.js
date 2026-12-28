@@ -167,3 +167,36 @@ document.addEventListener('submit', function(e){
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event: 'generate_lead', form_id: f.id || 'contato', page: location.pathname });
 }, true);
+
+/* ====== Cookies / LGPD: o GTM (GA4 + Meta Pixel) so carrega apos aceite ====== */
+(function(){
+  var KEY='mj_cookie_consent', GTM='GTM-PMT8HCLV';
+  function loadGTM(){
+    if(window.__gtmLoaded) return; window.__gtmLoaded=true;
+    window.dataLayer=window.dataLayer||[];
+    window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+    var s=document.createElement('script'); s.async=true;
+    s.src='https://www.googletagmanager.com/gtm.js?id='+GTM; document.head.appendChild(s);
+  }
+  function get(){ try{return localStorage.getItem(KEY);}catch(e){return null;} }
+  function set(v){ try{localStorage.setItem(KEY,v);}catch(e){} }
+  function close(){ var b=document.getElementById('cookie-banner'); if(b) b.remove(); }
+  function open(){
+    close();
+    var b=document.createElement('div'); b.id='cookie-banner'; b.setAttribute('role','dialog'); b.setAttribute('aria-label','Aviso de cookies');
+    b.innerHTML='<p>Usamos cookies para medir o uso do site e melhorar nossos anuncios. Veja a <a href="politica-privacidade.html">Politica de Privacidade</a>.</p><div class="cookie-actions"><button type="button" id="ck-no">Recusar</button><button type="button" id="ck-yes">Aceitar</button></div>';
+    document.body.appendChild(b);
+    document.getElementById('ck-yes').onclick=function(){ set('accepted'); loadGTM(); close(); };
+    document.getElementById('ck-no').onclick=function(){ set('declined'); close(); };
+  }
+  window.mjCookies={open:open};
+  document.addEventListener('DOMContentLoaded',function(){
+    var fl=document.querySelector('.footer-links');
+    if(fl){
+      fl.insertAdjacentHTML('beforeend','<a href="politica-privacidade.html">Privacidade</a><a href="#" id="ck-manage">Cookies</a>');
+      document.getElementById('ck-manage').onclick=function(e){e.preventDefault();open();};
+    }
+    var c=get();
+    if(c==='accepted') loadGTM(); else if(c!=='declined') open();
+  });
+})();
