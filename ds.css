@@ -66,3 +66,19 @@ body.ds::before{opacity:.18}
 .ds .hero-cats-all:hover{text-decoration:underline}
 @media (max-width:900px){.ds .emporio-hero{padding:2.5rem 0 2.5rem}.ds .hero-cats-list{grid-template-columns:1fr 1fr}.ds .btn-hero{flex:1 1 100%}}
 @media (max-width:480px){.ds .hero-cats{padding:1.2rem}.ds .hero-cats-list{grid-template-columns:1fr}}
+
+/* home: hero com ação e informação prática */
+.ds .hero-info{display:flex;flex-wrap:wrap;gap:.9rem 2rem;align-items:center;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(246,240,225,.25)}
+.ds .hero-info div{display:flex;flex-direction:column;line-height:1.3}
+.ds .hero-info strong{font-family:'Fraunces',serif;font-weight:500;color:var(--arroz);font-size:1.05rem}
+.ds .hero-info span{font-size:.82rem;color:rgba(246,240,225,.75)}
+.ds .hero-map{font-weight:600;font-size:.88rem;color:#E7B681;text-decoration:none}
+.ds .hero-map:hover{text-decoration:underline}
+.ds .hero-title{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05}
+.ds .btn-primary{border-radius:999px;background:var(--miso);color:#fff}
+.ds .btn-primary:hover{background:#9a6229}
+.ds .btn-ghost{color:var(--arroz)}
+.ds .strip-stats{background:var(--gergelim)}
+.ds .stat-n{font-family:'Fraunces',serif;color:var(--nori)}
+.ds .card-link{border-radius:26px 26px 26px 6px;overflow:hidden}
+.ds .banner-feijoada{background:var(--nori)}

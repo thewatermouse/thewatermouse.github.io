@@ -665,3 +665,9 @@ body::before {
 #cookie-banner .cookie-actions{display:flex;gap:.6rem;justify-content:flex-end}
 #cookie-banner button{font:inherit;cursor:pointer;border-radius:6px;padding:.5rem 1.1rem;border:1px solid #3d5a3a;background:transparent;color:#3d5a3a}
 #cookie-banner #ck-yes{background:#3d5a3a;color:#f2ead8}
+
+/* Botão fixo de WhatsApp (todas as páginas) */
+.wa-float{position:fixed;right:1rem;bottom:1rem;z-index:900;display:flex;align-items:center;gap:.5rem;background:#25D366;color:#fff;text-decoration:none;font-family:'DM Sans','Figtree',sans-serif;font-weight:600;font-size:.9rem;padding:.8rem 1.1rem;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.wa-float svg{width:22px;height:22px;fill:currentColor}
+.wa-float:hover{filter:brightness(.95)}
+@media (max-width:480px){.wa-float span{display:none}.wa-float{padding:.9rem}}
