@@ -1,0 +1,68 @@
+/* Design system Melinda & Julius — aplicado com <body class="ds"> */
+:root{
+  --arroz:#F6F0E1; --kuzu:#FBF8F0; --gergelim:#E4D8BA; --argila:#CDB98F;
+  --sumi:#2A2119; --shoyu:#4B3A2B; --miso:#B9783A; --umeboshi:#A8402F;
+  --nori:#2F4A35; --folha:#5E7C4E; --matcha:#A9B98A;
+  /* remapeia os tokens antigos */
+  --verde-escuro:#2F4A35; --verde-medio:#5E7C4E; --verde-claro:#A9B98A;
+  --bege-quente:#F6F0E1; --bege-escuro:#E4D8BA; --terracota:#B9783A;
+  --creme:#FBF8F0; --marrom-texto:#2A2119; --cinza-texto:#4B3A2B;
+}
+body.ds{font-family:'Figtree',system-ui,sans-serif;background:var(--arroz);color:var(--sumi)}
+body.ds::before{opacity:.18}
+.ds *{font-family:'Figtree',system-ui,sans-serif}
+.ds h1,.ds h2,.ds h3,.ds h4,.ds h1 *,.ds h2 *,.ds h3 *,.ds .section-title,.ds .section-title *{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto;font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:500;letter-spacing:-.01em}
+.ds h1 em,.ds h2 em,.ds .section-title em{font-style:italic;color:var(--miso)}
+.ds .section-label,.ds .eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--miso)}
+
+/* ícones */
+.ds .ic{width:1.7em;height:1.7em;flex:none;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* cabeçalho do empório */
+.ds .page-header--bege{background:var(--gergelim);position:relative;overflow:hidden}
+.ds .page-header--bege::after{content:"";position:absolute;right:-90px;bottom:-110px;width:360px;height:360px;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%232F4A35' stroke-width='6'%3E%3Ccircle cx='100' cy='100' r='86'/%3E%3Cpath d='M100 14a43 43 0 0 1 0 86 43 43 0 0 0 0 86'/%3E%3Ccircle cx='100' cy='57' r='9' fill='%232F4A35'/%3E%3Ccircle cx='100' cy='143' r='9'/%3E%3C/svg%3E") no-repeat center/contain;pointer-events:none}
+.ds .cats-bar{display:flex;flex-wrap:wrap;gap:.55rem}
+.ds .cats-bar span{display:inline-flex;align-items:center;gap:.5rem;background:var(--kuzu);color:var(--nori);border:1px solid var(--argila);border-radius:20px 20px 20px 5px;padding:.5rem .95rem .5rem .75rem;font-size:.86rem;font-weight:500;box-shadow:none;transition:.2s}
+.ds .cats-bar span:hover{background:var(--nori);color:var(--arroz);border-color:var(--nori);transform:translateY(-2px)}
+
+/* cartões das seções */
+.ds .emporio-cats-section{background:var(--kuzu)}
+.ds .emporio-cat{background:var(--arroz);border:1px solid var(--gergelim);border-radius:26px 26px 26px 6px;overflow:hidden}
+.ds .emporio-cat span{font-family:'Fraunces',serif;font-size:1rem;letter-spacing:0;text-transform:none;font-weight:500;color:var(--nori)}
+.ds .emporio-cat:hover{box-shadow:0 14px 34px rgba(47,74,53,.16)}
+.ds .emporio-cat-img{filter:saturate(.9) contrast(1.02)}
+
+/* botões */
+.ds .btn-whatsapp{border-radius:999px;background:var(--nori);color:var(--arroz)}
+.ds .btn-whatsapp:hover{background:var(--miso)}
+.ds .site-footer{background:var(--nori)}
+
+/* cartão de seção sem foto: ícone sobre fundo de argila */
+.ds .emporio-cat-img--icon{display:flex;align-items:center;justify-content:center;background:var(--gergelim);filter:none;position:relative}
+.ds .emporio-cat-img--icon .ic{width:34%;height:34%;color:var(--nori);stroke-width:1.2}
+.ds .emporio-cat-img--icon::after{content:"";position:absolute;right:14px;top:14px;width:22px;height:22px;opacity:.35;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%232F4A35' stroke-width='2.5'%3E%3Ccircle cx='24' cy='24' r='20'/%3E%3Cpath d='M24 4a10 10 0 0 1 0 20 10 10 0 0 0 0 20'/%3E%3C/svg%3E") no-repeat center/contain}
+
+/* hero do empório: ação primeiro */
+.ds .emporio-hero{padding:4rem 0 3.5rem}
+.ds .emporio-hero .header-sub{max-width:34rem;font-size:1.05rem;line-height:1.6;margin-top:1rem}
+.ds .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.6rem 0 1.8rem}
+.ds .btn-hero{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;transition:.2s}
+.ds .btn-hero--main{background:var(--nori);color:var(--arroz)}
+.ds .btn-hero--main:hover{background:var(--miso)}
+.ds .btn-hero--alt{border:1.5px solid var(--nori);color:var(--nori)}
+.ds .btn-hero--alt:hover{background:var(--nori);color:var(--arroz)}
+.ds .hero-proof{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem 2rem;padding:0;margin:0}
+.ds .hero-proof li{display:flex;flex-direction:column;line-height:1.2}
+.ds .hero-proof strong{font-family:'Fraunces',serif;font-size:1.35rem;font-weight:600;color:var(--nori)}
+.ds .hero-proof span{font-size:.78rem;color:var(--shoyu)}
+.ds .hero-proof-brands{flex-direction:row!important;align-items:center;gap:.9rem}
+.ds .hero-proof-brands img{height:26px;width:auto;max-width:78px;object-fit:contain;filter:grayscale(1);opacity:.7}
+.ds .hero-cats{background:var(--kuzu);border:1px solid var(--argila);border-radius:30px 30px 30px 8px;padding:1.6rem}
+.ds .hero-cats-title{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--miso);margin-bottom:1rem}
+.ds .hero-cats-list{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.ds .chip-cat{display:flex;align-items:center;gap:.6rem;min-height:48px;padding:.5rem .9rem;border:1px solid var(--gergelim);background:var(--arroz);border-radius:18px 18px 18px 5px;color:var(--nori);font-weight:500;font-size:.9rem;text-decoration:none;transition:.2s}
+.ds .chip-cat:hover{background:var(--nori);color:var(--arroz);border-color:var(--nori)}
+.ds .hero-cats-all{display:inline-block;margin-top:1rem;font-size:.86rem;font-weight:600;color:var(--miso);text-decoration:none}
+.ds .hero-cats-all:hover{text-decoration:underline}
+@media (max-width:900px){.ds .emporio-hero{padding:2.5rem 0 2.5rem}.ds .hero-cats-list{grid-template-columns:1fr 1fr}.ds .btn-hero{flex:1 1 100%}}
+@media (max-width:480px){.ds .hero-cats{padding:1.2rem}.ds .hero-cats-list{grid-template-columns:1fr}}
