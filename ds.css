@@ -82,3 +82,10 @@ body.ds::before{opacity:.18}
 .ds .stat-n{font-family:'Fraunces',serif;color:var(--nori)}
 .ds .card-link{border-radius:26px 26px 26px 6px;overflow:hidden}
 .ds .banner-feijoada{background:var(--nori)}
+.ds .contato-cta{margin-top:0}
+.ds .btn-hero{display:inline-flex}
+.ds .feijoada-card--solo{grid-template-columns:1fr}
+.ds .feijoada-card--solo .feijoada-card-info{padding:2.5rem 2rem}
+.ds .welcome-section{background:var(--arroz);padding:4rem 0}
+.ds .welcome-inner{max-width:46rem;text-align:center}
+.ds .welcome-quote{font-family:'Fraunces',serif;font-size:clamp(1.25rem,2.6vw,1.7rem);line-height:1.5;color:var(--nori);margin-top:1rem;font-style:italic}
