@@ -89,3 +89,11 @@ body.ds::before{opacity:.18}
 .ds .welcome-section{background:var(--arroz);padding:4rem 0}
 .ds .welcome-inner{max-width:46rem;text-align:center}
 .ds .welcome-quote{font-family:'Fraunces',serif;font-size:clamp(1.25rem,2.6vw,1.7rem);line-height:1.5;color:var(--nori);margin-top:1rem;font-style:italic}
+.ds .local-section{background:var(--kuzu);padding:3.5rem 0}
+.ds .local-inner{max-width:46rem}
+.ds .local-inner h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--nori);margin-bottom:1rem}
+.ds .local-inner h3{font-size:1.15rem;color:var(--nori);margin:1.8rem 0 .6rem}
+.ds .local-inner p,.ds .local-inner li{line-height:1.75;color:var(--shoyu)}
+.ds .local-inner ul{padding-left:1.2rem}
+.ds .info-card-local{background:var(--arroz);border:1px solid var(--gergelim);border-radius:24px 24px 24px 6px;padding:1.2rem 1.5rem;margin-top:2rem}
+.ds .info-card-local p{margin:.3rem 0}
